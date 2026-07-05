@@ -1,0 +1,4 @@
+digital_office_service.db
+uploads/
+.streamlit/
+__pycache__/
